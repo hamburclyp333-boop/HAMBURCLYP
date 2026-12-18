@@ -482,3 +482,57 @@ footer small {
     padding: 55px 5%;
   }
 }
+
+/* HAMBURCLYP - VIDEO PROMOCIONAL */
+
+.video-section {
+    width: 100%;
+    padding: 80px 20px;
+    box-sizing: border-box;
+    text-align: center;
+    background: linear-gradient(180deg, #080808, #17130a, #080808);
+}
+
+.video-section h2 {
+    color: #D4AF37;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 0 0 15px;
+}
+
+.video-section p {
+    color: #ffffff;
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.video-container {
+    width: min(100%, 390px);
+    margin: 0 auto;
+    padding: 7px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #D4AF37, #fff0a6, #a77b16);
+    border-radius: 22px;
+    box-shadow: 0 0 35px rgba(212,175,55,0.30);
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    background: #000;
+}
+
+@media (max-width: 600px) {
+    .video-section {
+        padding: 55px 15px;
+    }
+
+    .video-section h2 {
+        font-size: 27px;
+    }
+}
